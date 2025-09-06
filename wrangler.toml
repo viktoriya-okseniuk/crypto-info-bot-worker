@@ -1,0 +1,11 @@
+name = "crypto-bot-worker"
+main = "index.js"
+compatibility_date = "2025-09-06"
+
+kv_namespaces = [
+  { binding = "USER_DATA", id = "<your-user-kv-id>" },
+  { binding = "CACHE", id = "<your-cache-kv-id>" }
+]
+
+[vars]
+TOKEN = "YOUR_TELEGRAM_BOT_TOKEN"
